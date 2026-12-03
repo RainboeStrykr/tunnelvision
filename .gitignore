@@ -1,0 +1,18 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# App bundle and disk image produced by build.sh and make_dmg.sh
+Tunnelvision.app/
+Tunnelvision.dmg
+
+# Temporary staging folder used by make_dmg.sh
+dmg/
+
+# macOS
+.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+DerivedData/
