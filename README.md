@@ -1,12 +1,6 @@
-# Tunnelvision
-
-<p align="center">
-  <img src="Resources/logo.png" alt="Tunnelvision Logo" width="128" />
-</p>
+![Tunnelvision Screenshot](screenshot.jpg)
 
 A macOS menu bar app that helps you focus by dimming everything except your active window. Create tunnel vision—literally.
-
-![Tunnelvision Screenshot](screenshot.jpg)
 
 ## Features
 
@@ -112,8 +106,4 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 
 ## Demo
 
-https://github.com/user-attachments/assets/demo-video.mp4
-
-<video src="demo-video.mp4" controls>
-  Your browser does not support the video tag.
-</video>
+![Demo](https://github.com/user-attachments/assets/demo-video.mp4)
